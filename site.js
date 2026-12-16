@@ -24,8 +24,8 @@
     const PALETTES = {
       dark: { land: '#201F1B', residential: '#22211D', park: '#232A21', wood: '#222820', water: '#192427',
               minor: '#2D2B27', majorCasing: '#2A2824', major: '#393632', motorCasing: '#3B2A22', motor: '#4B3327' },
-      light: { land: '#EFEBE6', residential: '#ECE7E1', park: '#E2E7D9', wood: '#DDE4D3', water: '#D4DFE4',
-               minor: '#FFFFFF', majorCasing: '#E2DCD5', major: '#FFFFFF', motorCasing: '#F2CDB9', motor: '#FADFD0' },
+      light: { land: '#FBEDD3', residential: '#F8E8CB', park: '#EAE6C6', wood: '#E3E1BF', water: '#DCE3DD',
+               minor: '#FFF9EE', majorCasing: '#EFD9B4', major: '#FFFBF3', motorCasing: '#E9B98A', motor: '#F5D3AE' },
     };
     const paintFor = C => ({
       background: { 'background-color': C.land },
@@ -46,7 +46,8 @@
       highway_motorway_bridge_casing: { 'line-color': C.motorCasing },
       highway_motorway_bridge_inner: { 'line-color': C.motor },
     });
-    const theme = () => (root.dataset.theme === 'light' ? 'light' : 'dark');
+    // The site is cream now: the map uses the light palette unless a page asks for dark
+    const theme = () => (root.dataset.theme === 'dark' ? 'dark' : 'light');
     const paint = paintFor(PALETTES[theme()]);
     fetch('https://tiles.openfreemap.org/styles/positron')
       .then(r => r.json())

@@ -1160,3 +1160,118 @@ body {
 /* Phones: comfortable tap targets for the logo and the waitlist link */
 .nav .brand { min-height: 44px; }
 @media (max-width: 599px) { .get-alt { min-height: 40px; } }
+
+/* ===================== Cream and orange: Stressie's original colours (Dec 2026) ===================== */
+/* The page is cream (#FFF6E5) with dark ink text. Stressie orange (#BF6212) fills buttons and panels.
+   Small orange text uses a slightly deeper shade (--accent) so it stays readable on cream.
+   App close-ups, photo bands and cards that show the real app stay dark, like the app itself. */
+:root {
+  color-scheme: light;
+  --cream: #FFF6E5;
+  --orange: #BF6212;
+  --orange-deep: #9E500E;
+  --bg: #FFF6E5;
+  --bg-2: #FBEBD0;
+  --card: #F6E2C2;
+  --card-2: #F0D8B2;
+  --card-3: #E7CA9E;
+  --text: #2D2A26;
+  --text-2: #4A443C;
+  --muted: #6F6355;
+  --faint: #998C7A;
+  --line: rgba(45, 42, 38, .12);
+  --accent: #A6540E;
+  --accent-hi: #BF6212;
+  --accent-soft: rgba(191, 98, 18, .12);
+  --orange-a: #CC7323;
+  --orange-b: #BF6212;
+  --red: #BF6212;
+  --red-deep: #9E500E;
+  --ok: #3E7F3A;
+  --glass: rgba(255, 255, 255, .6);
+  --glass-2: rgba(255, 255, 255, .9);
+  --glass-edge: inset 0 0 0 1px rgba(191, 98, 18, .12);
+  --panel:
+    radial-gradient(120% 90% at 15% 0%, rgba(230, 140, 60, .55) 0%, rgba(230, 140, 60, 0) 60%),
+    linear-gradient(160deg, #BF6212 0%, #A3520D 100%);
+}
+html { background: var(--bg); }
+body {
+  background:
+    radial-gradient(55% 40% at 8% 0%, rgba(191, 98, 18, .08), transparent 70%),
+    radial-gradient(50% 40% at 90% 100%, rgba(191, 98, 18, .06), transparent 70%),
+    var(--bg);
+  background-attachment: fixed;
+}
+
+/* Surfaces that show the real app, or sit on a dark photo, keep the app's dark tokens */
+.app, .day, .partner-card, .metal, .biz, .ind-tile {
+  --bg: #1C1B17; --bg-2: #22211D; --card: #2B2A26; --card-2: #34322E; --card-3: #403D38;
+  --text: #FFFFFF; --text-2: #E8E5DF; --muted: #A7A29A; --faint: #78736B; --line: rgba(255, 255, 255, .08);
+  --accent: #F99A45; --accent-soft: rgba(247, 133, 33, .16); --ok: #8CCB86;
+  --glass: rgba(255, 255, 255, .14); --glass-2: rgba(255, 255, 255, .2);
+  --glass-edge: inset 0 0 0 1px rgba(255, 255, 255, .08);
+  color: var(--text);
+}
+/* Orange panels and the footer: white and cream on orange */
+.stage, .wrist, .get, .partner-demo, .gt-vis, .foot-card, .mani-teaser, .help {
+  --text: #FFFFFF; --text-2: #FFF6E5; --muted: rgba(255, 246, 229, .85); --faint: rgba(255, 246, 229, .65);
+  --line: rgba(255, 255, 255, .22); --accent: #FFE2B8;
+  --card: rgba(255, 255, 255, .12); --card-2: rgba(255, 255, 255, .16); --card-3: rgba(255, 255, 255, .26);
+  --glass: rgba(255, 255, 255, .14); --glass-2: rgba(255, 255, 255, .22);
+  --glass-edge: inset 0 0 0 1px rgba(255, 255, 255, .16);
+  color: var(--text);
+}
+.stage, .wrist, .get, .partner-demo, .gt-vis, .mani-teaser { background: var(--panel); box-shadow: 0 30px 60px -36px rgba(120, 55, 5, .55); }
+.foot-card { background: var(--orange); }
+.foot-card .pattern i, .mani-teaser .pattern i { color: rgba(255, 255, 255, .08); }
+.help { background: var(--orange); }
+
+/* Header: cream glass */
+.nav { background: rgba(255, 246, 229, .78); }
+.nav.is-scrolled { background: rgba(255, 246, 229, .94); box-shadow: 0 1px 0 var(--line); }
+
+/* The wordmark logo */
+.brand .logo { display: block; width: auto; height: 20px; }
+@media (max-width: 420px) { .brand .logo { height: 16px; } }
+.foot-brand .brand .logo { height: 24px; }
+.foot-logo { display: block; width: min(100%, 1100px); height: auto; margin: clamp(12px, 3vw, 32px) auto clamp(28px, 4vw, 56px); }
+.get-logo { display: block; width: min(78%, 420px); height: auto; margin-bottom: 6px; }
+
+/* Buttons: one solid orange main button, darker on hover */
+.btn-light { background: var(--orange); color: #fff; box-shadow: 0 10px 24px -14px rgba(150, 70, 5, .7); }
+.btn-light:hover { background: var(--orange-deep); }
+.get .btn-light, .ind-tile .btn-light { background: var(--cream); color: var(--orange-deep); box-shadow: none; }
+.get .btn-light:hover, .ind-tile .btn-light:hover { background: #fff; }
+.btn-dark { background: var(--card-2); color: var(--text); }
+.btn-dark:hover { background: var(--card-3); }
+
+/* Orange words in headings */
+.h1 em, .h2 em, .stanza em { color: var(--orange); background: none; -webkit-text-fill-color: currentColor; }
+.get .h2 em, .mani-teaser em { color: #FFE2B8; }
+.pin-dot, .fs.is-done .fs-n, .time[aria-selected="true"] i, .breath-steps span.on { background: var(--orange); }
+.fs-rail i { background: var(--orange); }
+.dial .done { stroke: var(--orange-a); }
+
+/* Hero map: cream veil instead of dark */
+.map { background: #FBEDD3; }
+.map-veil { background: linear-gradient(180deg, rgba(255, 246, 229, .5) 0%, rgba(255, 246, 229, .06) 16%, rgba(255, 246, 229, .06) 44%, rgba(255, 246, 229, .9) 66%, transparent 86%),
+                       radial-gradient(90% 70% at 50% 36%, transparent 45%, rgba(255, 246, 229, .6) 100%); }
+@media (min-width: 900px) {
+  .map-veil { background: radial-gradient(ellipse 42% 38% at 50% 54%, rgba(255, 246, 229, .92) 0%, rgba(255, 246, 229, .65) 55%, transparent 100%),
+                         linear-gradient(180deg, rgba(255, 246, 229, .35) 0%, transparent 20%, transparent 80%, var(--bg) 100%); }
+}
+.offer, .p-note { background: rgba(255, 255, 255, .92); color: var(--text); box-shadow: 0 18px 40px -22px rgba(120, 55, 5, .45), var(--glass-edge); }
+.of-btn { background: var(--orange); color: #fff; }
+.of-tag, .sleep-card .art-img span { color: #fff; }
+.dur i { color: var(--text); }
+
+/* Light page details */
+.badge { background: #000; }
+.chip, .qr-card { color: var(--text-2); }
+.get .qr-card { background: rgba(0, 0, 0, .14); }
+.beta-line i { box-shadow: 0 0 0 4px rgba(191, 98, 18, .2); }
+.err { color: #B3261E; }
+.field input[aria-invalid="true"], .field textarea[aria-invalid="true"] { outline-color: #B3261E; }
+.app { box-shadow: 0 34px 70px -34px rgba(110, 50, 5, .55); }
+.p-note { --text: #2D2A26; --accent: #A6540E; }

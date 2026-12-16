@@ -1,5 +1,11 @@
 # Stressie web design system
 
+**Current look (Dec 2026): cream and orange.** The page is cream `#FFF6E5` with dark ink text, and Stressie orange `#BF6212` fills the main buttons, the big panels and the footer. This layer is the last section of `site.css` ("Cream and orange"), so it wins over everything above it. The tables below describe the older dark look underneath it. Inside the cream layer:
+
+- `--bg` `#FFF6E5` page, `--bg-2` / `--card*` deeper creams, `--text` `#2D2A26` ink, `--orange` `#BF6212` fills, `--accent` `#A6540E` small orange text and icons (a little deeper so it stays readable on cream).
+- App close-ups, the industry photo band and the Wallet card keep the app's dark tokens. Orange panels and the footer switch to white and cream text.
+- **Logos:** the STRESSIE wordmark. `img/wordmark-ink.webp` in the header, `img/wordmark-white.webp` in the footer, `img/wordmark-white-glow.webp` on the orange "get" panels. The square S mark (`#mark`, `img/mark.svg`) is now orange `#BF6212` and is only used as the app icon and inside the app close-ups.
+
 The site looks like the app: warm dark, calm, with soft orange light and glass panels. Use the CSS variables, never raw hex.
 
 **How `site.css` is layered:** the first `:root` block at the top sets the base tokens. Further down, the "Calm dark" section (search for `Calm dark`) overrides some of them and adds the gradients and glass; that later block is what the live site looks like. When you change a token, change it in the block that wins (the later one, if the token appears there).
