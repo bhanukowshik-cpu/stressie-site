@@ -71,7 +71,7 @@ Phosphor Icons 2.1.1 from unpkg (regular and fill). Use `<i class="ph ph-name" a
 
 `img/` holds webp photos (industries, sleep, faces, offers). Export new photos as webp, around 1600px wide at most, and always set `alt` text and `width`/`height`.
 
-**Share image:** `img/og.png` (1200x630) is the preview LinkedIn, WhatsApp, iMessage and Slack show. Its source is `og-card.html` in the repo root, which uses `site.css` so it always matches the site. Edit that file, then re-render with the command in its top comment. Every page's `og:` and `twitter:` tags point at it. Icons: `img/favicon-96.png`, `img/apple-touch-icon.png`, `img/icon-192.png`, `img/icon-512.png` (all from `img/mark.svg`).
+**Share image:** `img/og.png` (1200x630) is the preview LinkedIn, WhatsApp, iMessage and Slack show. Its source is `og-card.html` in the repo root, which uses `site.css` so it always matches the site. Edit that file, then re-render with the command in its top comment. Every page's `og:` and `twitter:` tags point at it. Icons: `img/favicon.svg` is the source: a cream S on an orange rounded square, whose tail flattens into a straight line (stress settling into calm, and the flat bars of the wordmark's E). `img/favicon-96.png`, `img/icon-192.png`, `img/icon-512.png` and `favicon.ico` are rounded; `img/apple-touch-icon.png` is full-bleed square because iOS rounds it itself. Bump the `?v=` on the icon links when they change.
 
 ## Voice
 
